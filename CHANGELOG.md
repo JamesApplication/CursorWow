@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.4] - 2026-12-07
+
+### Modifié
+- Support de l'interface 12.2.0
+
 ## [1.0.3] - 2026-11-06
 
 ### Modifié

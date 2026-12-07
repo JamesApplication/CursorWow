@@ -1,4 +1,4 @@
-## Interface: 120107
+## Interface: 120200
 ## Title: CursorWow
 ## Notes: Personnalise l'apparence du curseur (forme, couleur, taille)
 ## Author: James
